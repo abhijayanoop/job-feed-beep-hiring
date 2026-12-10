@@ -11,7 +11,7 @@ Use the `job-feed-backend` branch. There is **no verified live URL**: the free R
 - `git diff --exit-code 31aadb4 -- tests/test_feed.py data/jobs.json` returned no diff. All original public interfaces and `search(jobs, city=None, role_contains=None, fresher_only=True)` remain intact.
 - NOTES.md has **10 lines**, covering defects, changes, discarded work (nothing), and limits. README clone commands explicitly select the submission branch. Its pip/uv and local Flask commands were exercised in ticket 03's clean public checkout; this rehearsal changes none of them.
 - No frontend, database, authentication, scraping, pagination, extra HTTP options, paid hosting, or generalized experience parser was added. Visible test success does not establish hidden-test success.
-- Run final publication/link checks after merging this handoff into the integration branch. Earlier public checkout evidence is recorded in ticket 03; this document does not claim its own commit has already been published.
+- Final integration verification on 10 December 2026: `uv run --with-requirements requirements.txt python -m pytest -q -p no:cacheprovider` returned **55 passed in 1.40s**. Original tests/data were unchanged against `31aadb4`; the exact search signature, 10-line NOTES.md, required deliverables and `git diff --check` passed. Standards and specification reviews reported **0 findings / 0 actionable findings**. Integration `be266d3889e5dd7f9e6b8bc5ec0a0d72a0ee7967` was pushed and cloned anonymously with credential helpers disabled; the public checkout had the same SHA. This final evidence update changes documentation only. No verified deployment or applicant-led practice is claimed.
 
 ## User-approved agent rehearsal
 
