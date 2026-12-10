@@ -1,4 +1,4 @@
-﻿# Job feed backend
+# Job feed backend
 
 Backend-only submission for the hiring challenge: Python search and `GET /jobs`
 over 325 fictional job posts. No frontend or database is included.
@@ -64,9 +64,9 @@ retain their input order. Existing `fresher_feed` keeps encounter order.
 
 The application resolves its dataset relative to `app.py`, independently of the
 working directory. Missing or unreadable data raises an error. The Flask local
-server is for development. Deployment verification is tracked separately in
-`.scratch/job-feed-backend/issues/04-attempt-free-deployment.md`; no live URL is
-claimed here while that attempt is pending.
+server is for development. A free Render deployment was attempted, but hosting
+required an authenticated account session that was unavailable. No service was
+created and there is no verified live URL. See [DEPLOYMENT.md](DEPLOYMENT.md).
 
 The visible suite contains 55 tests; hidden tests have not been run. Original
 `tests/test_feed.py` and `data/jobs.json` remain unchanged from baseline `31aadb4`.

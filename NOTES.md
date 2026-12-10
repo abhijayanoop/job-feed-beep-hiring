@@ -7,4 +7,4 @@ First duplicate wins before filtering, so a later newer/eligible copy can be hid
 Visible suite: 55 tests pass; hidden tests were not available or run.
 Nothing was thrown away; no frontend, database, or extra API options were added.
 Local setup uses Python 3.10+ with pip or uv; the Flask local server is for development.
-Deployment attempt is pending ticket 04; no verified live URL is claimed yet.
+Free Render deployment stopped at account login; no service was created or live URL verified (DEPLOYMENT.md).
