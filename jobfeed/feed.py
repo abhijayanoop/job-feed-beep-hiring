@@ -36,3 +36,12 @@ def dedupe(jobs):
 
 def fresher_feed(jobs):
     return [dict(j, city=normalize_city(j["city"])) for j in dedupe(jobs) if is_fresher(j)]
+
+
+def search(jobs, city=None, role_contains=None, fresher_only=True):
+    jobs = fresher_feed(jobs) if fresher_only else [dict(j, city=normalize_city(j["city"])) for j in dedupe(jobs)]
+    city = normalize_city(city).casefold() if city and city.strip() else None
+    role = role_contains.strip().casefold() if role_contains else ""
+    matches = [j for j in jobs if (city is None or j["city"].casefold() == city)
+               and role in j["title"].casefold()]
+    return sorted(matches, key=lambda j: j["posted_on"], reverse=True)
